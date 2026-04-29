@@ -1,0 +1,29 @@
+condition ? expressionIfTrue : expressionIfFalse;
+
+
+Syntax
+
+The syntax consists of a condition followed by a question mark (?), an expression to execute if the condition is truthy, a colon (:), and finally an expression to execute if the condition is falsy.
+
+
+he syntax new Point(3, 2) (often simplified in questions as "new Point 3, 2") is an Object Creation Expression in JavaScript.
+
+
+
+
+
+
+
+
+In JavaScript, a primary expression is the most basic building block of the language's expression syntax. They are "atomic" units that do not contain other expressions within them (except for those wrapped in parentheses) and have the highest evaluation precedence.
+
+
+
+
+
+
+
+To convert a value to a string in JavaScript without using the .toString() method, you can use several native alternatives. The most recommended and "correct" way is using the String() constructor
+
+
+
